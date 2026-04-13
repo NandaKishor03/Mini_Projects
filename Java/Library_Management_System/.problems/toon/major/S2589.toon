@@ -1,0 +1,18 @@
+generatedAt: "2026-04-13T15:35:42.988Z"
+rule: S2589
+count: 1
+details:
+  code: "java:S2589"
+  source: SonarLintScanner
+  path: "c:\\Users\\Nanda.LOQ\\Desktop\\Mini_Projects\\Java\\Library_Management_System"
+occurrences[1]:
+  - key: "src/Library.java:105:12:50"
+    file: src/Library.java
+    line: 106
+    textRange:
+      startLine: 106
+      endLine: 106
+      startOffset: 12
+      endOffset: 18
+    message: "Remove this expression which always evaluates to \"true\" [+2 locations]"
+    severity: MAJOR

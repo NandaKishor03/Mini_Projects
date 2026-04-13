@@ -1,0 +1,548 @@
+generatedAt: "2026-04-13T15:35:42.988Z"
+rule: S106
+count: 54
+details:
+  code: "java:S106"
+  source: SonarLintScanner
+  path: "c:\\Users\\Nanda.LOQ\\Desktop\\Mini_Projects\\Java\\Library_Management_System"
+occurrences[54]:
+  - key: "src/Library.java:16:8:32"
+    file: src/Library.java
+    line: 17
+    textRange:
+      startLine: 17
+      endLine: 17
+      startOffset: 8
+      endOffset: 18
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Library.java:23:12:33"
+    file: src/Library.java
+    line: 24
+    textRange:
+      startLine: 24
+      endLine: 24
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Library.java:25:12:34"
+    file: src/Library.java
+    line: 26
+    textRange:
+      startLine: 26
+      endLine: 26
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Library.java:34:12:35"
+    file: src/Library.java
+    line: 35
+    textRange:
+      startLine: 35
+      endLine: 35
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Library.java:36:12:36"
+    file: src/Library.java
+    line: 37
+    textRange:
+      startLine: 37
+      endLine: 37
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Library.java:42:8:37"
+    file: src/Library.java
+    line: 43
+    textRange:
+      startLine: 43
+      endLine: 43
+      startOffset: 8
+      endOffset: 18
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Library.java:49:12:38"
+    file: src/Library.java
+    line: 50
+    textRange:
+      startLine: 50
+      endLine: 50
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Library.java:51:12:39"
+    file: src/Library.java
+    line: 52
+    textRange:
+      startLine: 52
+      endLine: 52
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Library.java:61:12:40"
+    file: src/Library.java
+    line: 62
+    textRange:
+      startLine: 62
+      endLine: 62
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Library.java:63:12:41"
+    file: src/Library.java
+    line: 64
+    textRange:
+      startLine: 64
+      endLine: 64
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Library.java:65:12:42"
+    file: src/Library.java
+    line: 66
+    textRange:
+      startLine: 66
+      endLine: 66
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Library.java:67:12:43"
+    file: src/Library.java
+    line: 68
+    textRange:
+      startLine: 68
+      endLine: 68
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Library.java:78:12:44"
+    file: src/Library.java
+    line: 79
+    textRange:
+      startLine: 79
+      endLine: 79
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Library.java:79:12:45"
+    file: src/Library.java
+    line: 80
+    textRange:
+      startLine: 80
+      endLine: 80
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Library.java:81:12:46"
+    file: src/Library.java
+    line: 82
+    textRange:
+      startLine: 82
+      endLine: 82
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Library.java:89:16:47"
+    file: src/Library.java
+    line: 90
+    textRange:
+      startLine: 90
+      endLine: 90
+      startOffset: 16
+      endOffset: 26
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Library.java:94:12:48"
+    file: src/Library.java
+    line: 95
+    textRange:
+      startLine: 95
+      endLine: 95
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Library.java:102:16:49"
+    file: src/Library.java
+    line: 103
+    textRange:
+      startLine: 103
+      endLine: 103
+      startOffset: 16
+      endOffset: 26
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Library.java:106:12:51"
+    file: src/Library.java
+    line: 107
+    textRange:
+      startLine: 107
+      endLine: 107
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Library.java:112:12:52"
+    file: src/Library.java
+    line: 113
+    textRange:
+      startLine: 113
+      endLine: 113
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Library.java:115:16:53"
+    file: src/Library.java
+    line: 116
+    textRange:
+      startLine: 116
+      endLine: 116
+      startOffset: 16
+      endOffset: 26
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Library.java:122:12:54"
+    file: src/Library.java
+    line: 123
+    textRange:
+      startLine: 123
+      endLine: 123
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Library.java:125:16:55"
+    file: src/Library.java
+    line: 126
+    textRange:
+      startLine: 126
+      endLine: 126
+      startOffset: 16
+      endOffset: 26
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Library.java:132:12:56"
+    file: src/Library.java
+    line: 133
+    textRange:
+      startLine: 133
+      endLine: 133
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Library.java:135:16:57"
+    file: src/Library.java
+    line: 136
+    textRange:
+      startLine: 136
+      endLine: 136
+      startOffset: 16
+      endOffset: 26
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Main.java:10:12:1"
+    file: src/Main.java
+    line: 11
+    textRange:
+      startLine: 11
+      endLine: 11
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Main.java:11:12:2"
+    file: src/Main.java
+    line: 12
+    textRange:
+      startLine: 12
+      endLine: 12
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Main.java:12:12:3"
+    file: src/Main.java
+    line: 13
+    textRange:
+      startLine: 13
+      endLine: 13
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Main.java:13:12:4"
+    file: src/Main.java
+    line: 14
+    textRange:
+      startLine: 14
+      endLine: 14
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Main.java:14:12:5"
+    file: src/Main.java
+    line: 15
+    textRange:
+      startLine: 15
+      endLine: 15
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Main.java:15:12:6"
+    file: src/Main.java
+    line: 16
+    textRange:
+      startLine: 16
+      endLine: 16
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Main.java:16:12:7"
+    file: src/Main.java
+    line: 17
+    textRange:
+      startLine: 17
+      endLine: 17
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Main.java:17:12:8"
+    file: src/Main.java
+    line: 18
+    textRange:
+      startLine: 18
+      endLine: 18
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Main.java:18:12:9"
+    file: src/Main.java
+    line: 19
+    textRange:
+      startLine: 19
+      endLine: 19
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Main.java:19:12:10"
+    file: src/Main.java
+    line: 20
+    textRange:
+      startLine: 20
+      endLine: 20
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Main.java:20:12:11"
+    file: src/Main.java
+    line: 21
+    textRange:
+      startLine: 21
+      endLine: 21
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Main.java:21:12:12"
+    file: src/Main.java
+    line: 22
+    textRange:
+      startLine: 22
+      endLine: 22
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Main.java:22:12:13"
+    file: src/Main.java
+    line: 23
+    textRange:
+      startLine: 23
+      endLine: 23
+      startOffset: 12
+      endOffset: 22
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Main.java:35:20:14"
+    file: src/Main.java
+    line: 36
+    textRange:
+      startLine: 36
+      endLine: 36
+      startOffset: 20
+      endOffset: 30
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Main.java:38:20:15"
+    file: src/Main.java
+    line: 39
+    textRange:
+      startLine: 39
+      endLine: 39
+      startOffset: 20
+      endOffset: 30
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Main.java:40:20:16"
+    file: src/Main.java
+    line: 41
+    textRange:
+      startLine: 41
+      endLine: 41
+      startOffset: 20
+      endOffset: 30
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Main.java:46:20:17"
+    file: src/Main.java
+    line: 47
+    textRange:
+      startLine: 47
+      endLine: 47
+      startOffset: 20
+      endOffset: 30
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Main.java:52:20:18"
+    file: src/Main.java
+    line: 53
+    textRange:
+      startLine: 53
+      endLine: 53
+      startOffset: 20
+      endOffset: 30
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Main.java:55:20:19"
+    file: src/Main.java
+    line: 56
+    textRange:
+      startLine: 56
+      endLine: 56
+      startOffset: 20
+      endOffset: 30
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Main.java:57:20:20"
+    file: src/Main.java
+    line: 58
+    textRange:
+      startLine: 58
+      endLine: 58
+      startOffset: 20
+      endOffset: 30
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Main.java:63:20:21"
+    file: src/Main.java
+    line: 64
+    textRange:
+      startLine: 64
+      endLine: 64
+      startOffset: 20
+      endOffset: 30
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Main.java:66:20:22"
+    file: src/Main.java
+    line: 67
+    textRange:
+      startLine: 67
+      endLine: 67
+      startOffset: 20
+      endOffset: 30
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Main.java:73:20:23"
+    file: src/Main.java
+    line: 74
+    textRange:
+      startLine: 74
+      endLine: 74
+      startOffset: 20
+      endOffset: 30
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Main.java:79:20:24"
+    file: src/Main.java
+    line: 80
+    textRange:
+      startLine: 80
+      endLine: 80
+      startOffset: 20
+      endOffset: 30
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Main.java:81:20:25"
+    file: src/Main.java
+    line: 82
+    textRange:
+      startLine: 82
+      endLine: 82
+      startOffset: 20
+      endOffset: 30
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Main.java:87:20:26"
+    file: src/Main.java
+    line: 88
+    textRange:
+      startLine: 88
+      endLine: 88
+      startOffset: 20
+      endOffset: 30
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Main.java:89:20:27"
+    file: src/Main.java
+    line: 90
+    textRange:
+      startLine: 90
+      endLine: 90
+      startOffset: 20
+      endOffset: 30
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Main.java:107:20:28"
+    file: src/Main.java
+    line: 108
+    textRange:
+      startLine: 108
+      endLine: 108
+      startOffset: 20
+      endOffset: 30
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
+  - key: "src/Main.java:111:20:29"
+    file: src/Main.java
+    line: 112
+    textRange:
+      startLine: 112
+      endLine: 112
+      startOffset: 20
+      endOffset: 30
+    message: Replace this use of System.out by a logger.
+    severity: MAJOR
